@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f8f8f8;
+}
+
+header {
+    background: #0A74DA;
+    padding: 15px 0;
+}
+
+nav {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #fff;
+    font-size: 24px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav ul li a:hover {
+    color: yellow;
+}
+
+.menu-btn {
+    display: none;
+    font-size: 30px;
+    color: white;
+    cursor: pointer;
+}
+
+.section {
+    padding: 40px 10%;
+}
+
+.hero {
+    background: linear-gradient(to right, #0A74DA, #53A7F0);
+    color: white;
+    text-align: center;
+    padding: 80px 10%;
+}
+
+.form-container {
+    background: white;
+    width: 50%;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #bbb;
+}
+
+form label {
+    margin-top: 10px;
+    display: block;
+}
+
+form input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+}
+
+form button {
+    margin-top: 15px;
+    padding: 10px;
+    width: 100%;
+    border: none;
+    background: #0A74DA;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.msg {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.product-grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.product {
+    background: white;
+    width: 200px;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 10px #ccc;
+}
+
+.product img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.product button {
+    margin-top: 10px;
+    padding: 8px 15px;
+    background: #0A74DA;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Responsive menu */
+@media (max-width: 768px) {
+    nav ul {
+        display: none;
+        flex-direction: column;
+        background: #0A74DA;
+        text-align: center;
+        width: 100%;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav ul.open {
+        display: block;
+    }
+
+    .form-container {
+        width: 90%;
+    }
+
+    .product-grid {
+        justify-content: center;
+    }
+}

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <h2 class="logo">MyShop</h2>
+            <ul class="menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+                <li><a href="#about">About Us</a></li>
+            </ul>
+            <div class="menu-btn" id="menu-btn">☰</div>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="section hero">
+        <h1>Welcome to MyShop</h1>
+        <p>Your trusted online shopping partner.</p>
+    </section>
+
+    <!-- Registration Form -->
+    <section class="section form-container">
+        <h2>User Registration</h2>
+        <form id="registerForm">
+            <label>Full Name:</label>
+            <input type="text" id="regName" required>
+
+            <label>Email:</label>
+            <input type="email" id="regEmail" required>
+
+            <label>Password:</label>
+            <input type="password" id="regPass" minlength="6" required>
+
+            <label>Mobile Number:</label>
+            <input type="tel" id="regPhone" pattern="[0-9]{10}" required>
+
+            <button type="submit">Register</button>
+            <p class="msg" id="regMsg"></p>
+        </form>
+    </section>
+
+    <!-- Login Form -->
+    <section class="section form-container">
+        <h2>Login</h2>
+        <form id="loginForm">
+            <label>Email:</label>
+            <input type="email" id="logEmail" required>
+
+            <label>Password:</label>
+            <input type="password" id="logPass" minlength="6" required>
+
+            <button type="submit">Login</button>
+            <p class="msg" id="logMsg"></p>
+        </form>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="section">
+        <h2>Featured Products</h2>
+        <div class="product-grid">
+
+            <div class="product">
+                <img src="https://via.placeholder.com/200">
+                <h3>Smartphone</h3>
+                <p>₹12,999</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="https://via.placeholder.com/200">
+                <h3>Headphones</h3>
+                <p>₹999</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="https://via.placeholder.com/200">
+                <h3>Smartwatch</h3>
+                <p>₹2,499</p>
+                <button>Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Dashboard -->
+    <section id="dashboard" class="section">
+        <h2>User Dashboard</h2>
+
+        <h3>Orders List</h3>
+        <ul>
+            <li>Order #12345 – Delivered</li>
+            <li>Order #12346 – In Transit</li>
+        </ul>
+
+        <h3>Wishlist</h3>
+        <ul>
+            <li>Wireless Earbuds</li>
+            <li>Gaming Mouse</li>
+        </ul>
+
+        <h3>Customer Reviews</h3>
+        <ul>
+            <li>“Amazing experience!” – John</li>
+            <li>“Fast delivery.” – Maria</li>
+        </ul>
+
+        <h3>Customer Care</h3>
+        <p>Email: support@myshop.com | Phone: +91 9876543210</p>
+
+        <h3>Report an Issue</h3>
+        <p>Use this section for complaints regarding delivery or payment failures.</p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <h2>Contact Us</h2>
+        <p>Email: support@myshop.com</p>
+        <p>Phone: +91 9876543210</p>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2>About Us</h2>
+        <p>MyShop is a trusted platform delivering quality products at unbeatable prices.</p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
